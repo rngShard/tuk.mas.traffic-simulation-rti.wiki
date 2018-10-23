@@ -1,3 +1,13 @@
+Some general remarks:
+- naming scheme of logs: `[logId]-[graphName]-[carAgent/plannerAgent].log`
+- this all only assumes a single type of traveller agent (guy with personal car)
+    - trains with schedule and all makes things exponentially more complex in network setting
+- only 2 types of agents (car & planner)
+- ts is of format what's returned by Python's `str(datetime.datetime.now())` (--> e.g. '2018-10-18 10:44:12.671912')
+
+
+---
+
 # CarAgents-log
 
 `ts ; action (spawn/reach/enter/despawn) ; agentId ; <dep. on action>`
@@ -19,12 +29,3 @@
 - ts ; GOD ; listOfEdges ; factor
     - > (agentId 'GOD' reserved, this indicates global event which changes the network graph (and as such is placed in planner agent, as this is the one utilizing the network graph to give directions to the carAgents ))
     - > reduce global events to slowing a list of vertices down by a specified factor [0,1)
-
----
-# Notes:
-- naming scheme of logs: [logId]-[graphIdx]-[carAgent/plannerAgent].log
-- this all only assumes a single type of traveller agent (guy with personal car)
-    - trains with schedule and all makes things exponentially more complex in network setting
-- only 2 types of agents (car & planner)
-- ts is of format what's returned by Python's `str(datetime.datetime.now()` (--> e.g. '2018-10-18 10:44:12.671912')
-
