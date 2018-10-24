@@ -24,7 +24,7 @@ Some general remarks:
 
 # plannerAgent.log
 
-` ts ; action (INIT/UPDATE/REROUTE); agentId ; routeNodes ; routeLinkValues`
+- ` ts ; action (INIT/UPDATE/REROUTE); agentId ; routeNodes ; routeLinkValues`
     - > first entry in routeNodes-list is the node currently on (making the last the goal node)
     - > routeLinkValues have one entry less than routeNodes 
     - > routeLinkValues-list of ms values as of time of computing shortest path
@@ -32,6 +32,6 @@ Some general remarks:
 
 # events.log
 
-- ts ; listOfEdges ; factor
+- `ts ; listOfEdges ; factor`
     - > indicates global event which changes the network graph (and as such is thrown in planner agent, as this is the one utilizing the network graph to give up-to-date directions to the non-LOCAL carAgents)
     - > use global events to slowing a list of vertices down by a specified factor [0,1)
