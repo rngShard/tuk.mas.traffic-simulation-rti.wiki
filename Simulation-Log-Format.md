@@ -4,6 +4,7 @@ Some general remarks:
     - trains with schedule and all makes things exponentially more complex in network setting
 - only 2 types of agents (car & planner; events as separate result from the planner)
 - ts is of format what's returned by Python's `str(datetime.datetime.now())` (--> e.g. '2018-10-18 10:44:12.671912')
+- !! first ts in carAgents.log MUST be the smallest throughout all logs (entry-point; spawn first agent)
 - ! logs need to be ordered by time (inc.) !
   - > to init. animation setTimeouts, first line of carAgents.log is used
   - > queuing of paths for agents (where paths are saved by ts) are read in by iterating ofer ts-key of stored agentDataObj
