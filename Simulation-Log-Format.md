@@ -35,3 +35,4 @@ Some general remarks:
 - `ts ; listOfEdges ; factor`
     - > indicates global event which changes the network graph (and as such is thrown in planner agent, as this is the one utilizing the network graph to give up-to-date directions to the non-LOCAL carAgents)
     - > use global events to slowing a list of vertices down by a specified factor [0,1)
+    - listOfEdges has form _(fromId-toId),(fromId-toId),..._
